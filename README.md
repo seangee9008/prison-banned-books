@@ -81,7 +81,7 @@ Or open either notebook in Colab. The first cell clones this repo, so the relati
 | Name | Role |
 |---|---|
 | Connie Gao | Data Specialist / Editor |
-| **Sean Gee** | **Data Specialist / Editor**: extracted, transformed, and loaded the dataset; wrote the methodology and step-by-step data narrative |
+| **Sean Gee** | **Data Specialist / Editor**
 | Noam Lazarov | Data Visualization Specialist |
 | Amelia Luong | Content Developer |
 | Su-Han Tan | Project Manager |
