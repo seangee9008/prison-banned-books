@@ -3,10 +3,9 @@
 > *Behind every banned book is a question of power.*
 
 A data story about which publications U.S. state prisons ban, who decides what counts as "dangerous," what incarcerated readers lose, and how much the public can actually learn from the records states release.
-Built for **UCLA DH 101 (Intro to Digital Humanities)**, Fall 2026, by the B5 Prison Reform Group.
 
-🔗 **Live site:** [bannedinprison.humspace.ucla.edu](https://bannedinprison.humspace.ucla.edu/)
-🗄️ **Archived copy:** [Wayback Machine snapshots](https://web.archive.org/web/*/bannedinprison.humspace.ucla.edu/*)
+**Live site:** [bannedinprison.humspace.ucla.edu](https://bannedinprison.humspace.ucla.edu/)
+**Archived copy:** [Wayback Machine snapshots](https://web.archive.org/web/*/bannedinprison.humspace.ucla.edu/*)
 
 This repository holds the data pipeline behind the site, so the project stays reproducible even if the site goes offline.
 
